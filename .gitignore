@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Runtime database: contains live session tokens and password hashes,
+# must never be committed. A fresh one is auto-created on first server start.
+data/mystery_db.json
